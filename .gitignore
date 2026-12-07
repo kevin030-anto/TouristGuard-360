@@ -1,0 +1,60 @@
+# IDEs
+.idea/
+.vscode/
+.cursor/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS specific
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python / Backend
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+*.sqlite3
+*.db
+touristguard.db
+venv/
+ENV/
+env.bak/
+venv.bak/
+.env
+
+# Uploads
+backend/uploads/
+
+# Flutter (though it has its own .gitignore, it's good to ignore at root too)
+.dart_tool/
+build/
+.pub-cache/
+.pub/
+/tourist_guard_app/build/
+/tourist_guard_app/.dart_tool/

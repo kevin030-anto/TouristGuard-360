@@ -1,0 +1,75 @@
+name: tourist_guard_app
+description: "TouristGuard 360 - Tourist Safety, Awareness, and Information System"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Maps
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.0
+
+  # State management
+  provider: ^6.1.1
+
+  # HTTP
+  http: ^1.2.0
+
+  # Auth
+  google_sign_in: ^6.2.1
+  shared_preferences: ^2.2.2
+
+  # Location
+  geolocator: ^10.1.0
+  geocoding: ^3.0.0
+
+  # File handling
+  image_picker: ^1.0.7
+  file_picker: ^10.3.10
+
+  # Internationalization
+  intl: any
+
+  # Permissions
+  permission_handler: ^11.3.0
+
+  # AI
+  google_generative_ai: ^0.4.3
+
+  # Local notifications
+  flutter_local_notifications: ^19.5.0
+
+  # Background tasks (alerts when app closed)
+  workmanager: ^0.9.0+3
+
+  # UI
+  country_code_picker: ^3.0.0
+  url_launcher: ^6.2.4
+  path_provider: ^2.1.2
+  open_file: ^3.5.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+  # App icon generation
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
